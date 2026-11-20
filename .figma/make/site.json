@@ -1,0 +1,10 @@
+{
+  "description": "Streamlines WordPress blog design and customization through an intuitive visual interface, enabling users to redesign and optimize their blog layouts without coding knowledge.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

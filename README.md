@@ -1,1 +1,0 @@
-# WordPressBlogRedesign-JOSEFINE
